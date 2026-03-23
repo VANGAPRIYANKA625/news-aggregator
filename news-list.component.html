@@ -1,0 +1,7 @@
+<div class="news-list">
+  <div *ngFor="let news of newsList" class="news-item">
+    <h3>{{ news.title }}</h3>
+    <p>{{ news.description }}</p>
+    <small>{{ news.publishedAt | date:'short' }}</small>
+  </div>
+</div>

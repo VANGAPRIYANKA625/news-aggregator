@@ -1,0 +1,13 @@
+<app-header (search)="onSearch($event)"></app-header>
+
+<div class="container mt-3">
+  <app-filters
+    (sentiment)="onSentimentFilter($event)"
+    (bias)="onBiasFilter($event)"
+    (topic)="onTopicFilter($event)">
+  </app-filters>
+
+  <app-news-list></app-news-list>
+
+  <app-fact-check-sidebar></app-fact-check-sidebar>
+</div>
